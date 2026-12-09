@@ -1,0 +1,7 @@
+
+Name of Quantlet: TransAlta_FinancialReport_Figure
+Published in: 'Non'
+Description: 'Figure illustration for TransAlta financial report'
+Keywords: 'Figure, python'
+Author: 'Ruting Rainy WANG' 
+Submitted:  '09.12.2026'
